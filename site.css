@@ -1,0 +1,195 @@
+:root {
+    --green-dark: #14532d;
+    --green-main: #1f8a4c;
+    --green-light: #e6f7ed;
+    --earth-main: #8c6239;
+    --sky-light: #e3f4fc;
+    --accent: #ff7a00;
+    --accent-hover: #e06500;
+    --accent-yellow: #ffb703;
+    --bg-page: #faf9f5;
+    --text-main: #18291f;
+    --text-muted: #52665a;
+}
+
+body {
+    background-color: var(--bg-page) !important;
+    color: var(--text-main) !important;
+    font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: var(--green-dark);
+}
+
+.navbar.bg-dark,
+.bg-forest {
+    background-color: var(--green-main) !important;
+}
+
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .active > .nav-link {
+    color: var(--accent-yellow) !important;
+}
+
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: var(--accent-hover);
+}
+
+.btn {
+    border-radius: 0.65rem;
+    font-weight: 600;
+}
+
+.btn-primary,
+.btn-success,
+.btn-accent {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn-accent:hover {
+    background-color: var(--accent-hover) !important;
+    border-color: var(--accent-hover) !important;
+}
+
+.btn-outline-secondary {
+    color: var(--green-main) !important;
+    border-color: var(--green-main) !important;
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--green-main) !important;
+    color: #ffffff !important;
+}
+
+.jumbotron {
+    background: linear-gradient(135deg, var(--green-light) 0%, var(--sky-light) 100%);
+    border-radius: 1rem;
+}
+
+.jumbotron.hero-banner {
+    background: linear-gradient(rgba(20, 83, 45, 0.55), rgba(24, 41, 31, 0.65)),
+                url('../images/2706d6b00b767e219a86e58b05ab8cad.jpg') center/cover no-repeat !important;
+    padding: 5rem 2rem;
+    border-radius: 1rem;
+    color: #ffffff;
+}
+
+.jumbotron.hero-banner h1 {
+    color: #ffffff !important;
+}
+
+.card {
+    border-radius: 1rem;
+    border-color: #d5e6dc;
+}
+
+.bike-card-img {
+    height: 260px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+.photo-eco {
+    border-radius: 1rem;
+    object-fit: cover;
+}
+
+main > .container {
+    padding: 70px 15px 20px;
+}
+
+.footer {
+    background-color: var(--green-light) !important;
+    border-top: 1px solid #cce3d5;
+    color: var(--text-muted);
+    font-size: .9em;
+    height: 60px;
+}
+
+.footer > .container {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.not-set {
+    color: var(--accent-hover);
+    font-style: italic;
+}
+
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+}
+
+a.asc:after {
+    border-bottom: solid 7px var(--green-main);
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px var(--green-main);
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
+}
+
+.hint-block {
+    display: block;
+    margin-top: 5px;
+    color: var(--text-muted);
+}
+
+.error-summary {
+    color: #9e2a1c;
+    background: #fff1ed;
+    border-left: 3px solid var(--accent);
+    padding: 10px 20px;
+    margin: 0 0 15px 0;
+}
+
+.nav li > form > button.logout {
+    padding-top: 7px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+@media(max-width:767px) {
+    .nav li > form > button.logout {
+        display: block;
+        text-align: left;
+        width: 100%;
+        padding: 10px 0;
+    }
+}
+
+.nav > li > form > button.logout:focus,
+.nav > li > form > button.logout:hover {
+    text-decoration: none;
+    color: var(--accent-yellow);
+    outline: none;
+}
